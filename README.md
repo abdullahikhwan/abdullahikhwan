@@ -1,61 +1,13 @@
 <p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="Abdullah Ikhwan K A — MITS Kochi CSE student">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg">
-  <img src="./assets/whoami.svg" width="100%" alt="About Abdullah" loading="lazy">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/education-mobile.svg">
-  <img src="./assets/education.svg" width="100%" alt="MITS Kochi Computer Science and Engineering, 100x School" loading="lazy">
-</picture>
-</p>
-
-<p align="center">
-<a href="https://www.codekootu.codes/members">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/code-kootu-mobile.svg">
-  <img src="./assets/code-kootu.svg" width="100%" alt="Code Kootu original logo and Embedded Software &amp; Firmware Engineer" loading="lazy">
-</picture>
-</a>
-</p>
-
-<p align="center">
-<a href="https://tracevisualizer.pages.dev/">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/trace-mobile.svg">
-  <img src="./assets/trace.svg" width="100%" alt="Trace — engineering graphics visualizer and EG CAD collaboration" loading="lazy">
-</picture>
-</a>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
-  <img src="./assets/stack.svg" width="100%" alt="Languages and tools" loading="lazy">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/signal-mobile.svg">
-  <img src="./assets/signal.svg" width="100%" alt="Firmware signal and interests" loading="lazy">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/connect-mobile.svg">
-  <img src="./assets/connect.svg" width="100%" alt="Connect with Abdullah" loading="lazy">
-</picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" width="100%" alt="hero — terminal session"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg"><img src="./assets/whoami.svg" width="100%" alt="whoami — terminal session" loading="lazy"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/education-mobile.svg"><img src="./assets/education.svg" width="100%" alt="education — terminal session" loading="lazy"></picture>
+<a href="https://www.codekootu.codes/members"><picture><source media="(max-width: 600px)" srcset="./assets/code-kootu-mobile.svg"><img src="./assets/code-kootu.svg" width="100%" alt="code-kootu — terminal session" loading="lazy"></picture></a>
+<a href="https://tracevisualizer.pages.dev/"><picture><source media="(max-width: 600px)" srcset="./assets/trace-mobile.svg"><img src="./assets/trace.svg" width="100%" alt="trace — terminal session" loading="lazy"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg"><img src="./assets/stack.svg" width="100%" alt="stack — terminal session" loading="lazy"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/signal-mobile.svg"><img src="./assets/signal.svg" width="100%" alt="signal — terminal session" loading="lazy"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/connect-mobile.svg"><img src="./assets/connect.svg" width="100%" alt="connect — terminal session" loading="lazy"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg"><img src="./assets/footer.svg" width="100%" alt="footer — terminal session" loading="lazy"></picture>
 </p>
 
 <h4 align="center">❯ ls ~/links &nbsp;·&nbsp; explore my work</h4>
