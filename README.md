@@ -1,12 +1,11 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/terminal-mobile.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal.png">
     <img src="./assets/terminal.svg" width="100%" alt="Abdullah Ikhwan K A’s profile terminal. CSE student at MITS Kochi, student at 100x School, creator of Trace, and embedded software and firmware engineer at Code Kootu.">
   </picture>
 </p>
 
-<h4 align="center">~/links &nbsp;·&nbsp; explore my work</h4>
+<h4 align="center">❯ ls ~/links &nbsp;·&nbsp; explore my work</h4>
 
 <p align="center">
   <a href="https://tracevisualizer.pages.dev/"><img src="./assets/badges/trace.svg" height="30" alt="Try the Trace demo"></a>
@@ -15,7 +14,7 @@
   <a href="https://youtube.com/@abdullah_ikhwan_official"><img src="./assets/badges/youtube.svg" height="30" alt="Abdullah on YouTube"></a>
 </p>
 
-<h4 align="center">~/activity &nbsp;·&nbsp; GitHub</h4>
+<h4 align="center">❯ git status &nbsp;·&nbsp; GitHub</h4>
 
 <p align="center">
   <a href="https://github.com/abdullahikhwan?tab=followers"><img src="https://img.shields.io/github/followers/abdullahikhwan?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;logoColor=b8d8a2&amp;labelColor=111b15&amp;color=243a2c" alt="Followers of @abdullahikhwan"></a>
@@ -23,7 +22,7 @@
   <a href="https://github.com/abdullahikhwan777/EG-Visualizer/forks"><img src="https://img.shields.io/github/forks/abdullahikhwan777/EG-Visualizer?style=for-the-badge&amp;label=Trace%20forks&amp;logo=github&amp;logoColor=c5b4e7&amp;labelColor=111b15&amp;color=322d40" alt="Forks of the Trace repository"></a>
 </p>
 
-<h4 align="center">~/toolkit &nbsp;·&nbsp; languages &amp; tools</h4>
+<h4 align="center">❯ ls ~/toolkit &nbsp;·&nbsp; languages &amp; tools</h4>
 
 <p align="center">
   <img src="./assets/badges/c.svg" height="30" alt="C">
