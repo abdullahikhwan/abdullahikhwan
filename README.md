@@ -1,8 +1,61 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/terminal-mobile.svg">
-    <img src="./assets/terminal.svg" width="100%" alt="Abdullah Ikhwan K A’s profile terminal. CSE student at MITS Kochi, student at 100x School, creator of Trace, and embedded software and firmware engineer at Code Kootu.">
-  </picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Abdullah Ikhwan K A — MITS Kochi CSE student">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg">
+  <img src="./assets/whoami.svg" width="100%" alt="About Abdullah" loading="lazy">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/education-mobile.svg">
+  <img src="./assets/education.svg" width="100%" alt="MITS Kochi Computer Science and Engineering, 100x School" loading="lazy">
+</picture>
+</p>
+
+<p align="center">
+<a href="https://www.codekootu.codes/members">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/code-kootu-mobile.svg">
+  <img src="./assets/code-kootu.svg" width="100%" alt="Code Kootu original logo and Embedded Software &amp; Firmware Engineer" loading="lazy">
+</picture>
+</a>
+</p>
+
+<p align="center">
+<a href="https://tracevisualizer.pages.dev/">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/trace-mobile.svg">
+  <img src="./assets/trace.svg" width="100%" alt="Trace — engineering graphics visualizer and EG CAD collaboration" loading="lazy">
+</picture>
+</a>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Languages and tools" loading="lazy">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/signal-mobile.svg">
+  <img src="./assets/signal.svg" width="100%" alt="Firmware signal and interests" loading="lazy">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/connect-mobile.svg">
+  <img src="./assets/connect.svg" width="100%" alt="Connect with Abdullah" loading="lazy">
+</picture>
 </p>
 
 <h4 align="center">❯ ls ~/links &nbsp;·&nbsp; explore my work</h4>
@@ -22,20 +75,6 @@
   <a href="https://github.com/abdullahikhwan777/EG-Visualizer/forks"><img src="https://img.shields.io/github/forks/abdullahikhwan777/EG-Visualizer?style=for-the-badge&amp;label=Trace%20forks&amp;logo=github&amp;logoColor=c5b4e7&amp;labelColor=111b15&amp;color=322d40" alt="Forks of the Trace repository"></a>
 </p>
 
-<h4 align="center">❯ ls ~/toolkit &nbsp;·&nbsp; languages &amp; tools</h4>
-
-<p align="center">
-  <img src="./assets/badges/c.svg" height="30" alt="C">
-  <img src="./assets/badges/cpp.svg" height="30" alt="C++">
-  <img src="./assets/badges/python.svg" height="30" alt="Python">
-  <img src="./assets/badges/ts.svg" height="30" alt="TypeScript">
-  <img src="./assets/badges/js.svg" height="30" alt="JavaScript">
-  <br>
-  <img src="./assets/badges/html.svg" height="30" alt="HTML">
-  <img src="./assets/badges/css.svg" height="30" alt="CSS">
-  <img src="./assets/badges/git.svg" height="30" alt="Git">
-  <img src="./assets/badges/firmware.svg" height="30" alt="Embedded firmware">
-</p>
 
 <details>
 <summary>Read my profile in plain text</summary>
@@ -67,3 +106,4 @@ Outside of coursework, I shoot photos and edit videos.
 [LinkedIn](https://www.linkedin.com/in/abdullah-ikhwan-k-a-6b21b0417/) · [YouTube](https://youtube.com/@abdullah_ikhwan_official)
 
 </details>
+
