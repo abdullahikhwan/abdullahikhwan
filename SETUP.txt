@@ -1,2 +1,2 @@
-Upload README.md and assets/ to your public abdullahikhwan profile repository.
-The name animation loops automatically in SVG-capable browsers. Open preview.html locally for the scroll-reveal demo. GitHub does not support custom scroll-triggered JavaScript in README files.
+V7 — REAL FRAME-BY-FRAME GIF ANIMATION
+Upload README.md and the complete assets folder to the root of your public abdullahikhwan/abdullahikhwan repository. Commit both the README and new GIF assets to the default branch. Refresh your profile with Ctrl+F5. The new filenames avoid reusing older cached SVG URLs. The GIF loops indefinitely and requires no scripts. The optional preview.html includes scroll reveals; GitHub READMEs do not support custom scroll-triggered JavaScript.

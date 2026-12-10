@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg"><img src="./assets/hero.svg" width="100%" alt="hero — terminal session"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/terminal-type-v8-mobile.gif"><img src="./assets/terminal-type-v8.gif" width="100%" alt="hero — terminal session"></picture>
 <picture><source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg"><img src="./assets/whoami.svg" width="100%" alt="whoami — terminal session" loading="lazy"></picture>
 <picture><source media="(max-width: 600px)" srcset="./assets/education-mobile.svg"><img src="./assets/education.svg" width="100%" alt="education — terminal session" loading="lazy"></picture>
 <a href="https://www.codekootu.codes/members"><picture><source media="(max-width: 600px)" srcset="./assets/code-kootu-mobile.svg"><img src="./assets/code-kootu.svg" width="100%" alt="code-kootu — terminal session" loading="lazy"></picture></a>
