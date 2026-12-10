@@ -6,6 +6,8 @@
   </picture>
 </p>
 
+<h4 align="center">~/links &nbsp;·&nbsp; explore my work</h4>
+
 <p align="center">
   <a href="https://tracevisualizer.pages.dev/"><img src="./assets/badges/trace.svg" height="30" alt="Try the Trace demo"></a>
   <a href="https://www.codekootu.codes/members"><img src="./assets/badges/code-kootu.svg" height="30" alt="Meet the Code Kootu team"></a>
@@ -13,11 +15,15 @@
   <a href="https://youtube.com/@abdullah_ikhwan_official"><img src="./assets/badges/youtube.svg" height="30" alt="Abdullah on YouTube"></a>
 </p>
 
+<h4 align="center">~/activity &nbsp;·&nbsp; GitHub</h4>
+
 <p align="center">
-  <a href="https://github.com/abdullahikhwan?tab=followers"><img src="https://img.shields.io/github/followers/abdullahikhwan?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;logoColor=8aef9f&amp;labelColor=111b15&amp;color=243a2c" alt="Followers of @abdullahikhwan"></a>
-  <a href="https://github.com/abdullahikhwan777/EG-Visualizer/stargazers"><img src="https://img.shields.io/github/stars/abdullahikhwan777/EG-Visualizer?style=for-the-badge&amp;label=Trace%20stars&amp;logo=github&amp;logoColor=65e6cd&amp;labelColor=111b15&amp;color=223a32" alt="Stars on the Trace repository"></a>
-  <a href="https://github.com/abdullahikhwan777/EG-Visualizer/forks"><img src="https://img.shields.io/github/forks/abdullahikhwan777/EG-Visualizer?style=for-the-badge&amp;label=Trace%20forks&amp;logo=github&amp;logoColor=c7adff&amp;labelColor=111b15&amp;color=322d40" alt="Forks of the Trace repository"></a>
+  <a href="https://github.com/abdullahikhwan?tab=followers"><img src="https://img.shields.io/github/followers/abdullahikhwan?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;logoColor=b8d8a2&amp;labelColor=111b15&amp;color=243a2c" alt="Followers of @abdullahikhwan"></a>
+  <a href="https://github.com/abdullahikhwan777/EG-Visualizer/stargazers"><img src="https://img.shields.io/github/stars/abdullahikhwan777/EG-Visualizer?style=for-the-badge&amp;label=Trace%20stars&amp;logo=github&amp;logoColor=7ed9cc&amp;labelColor=111b15&amp;color=223a32" alt="Stars on the Trace repository"></a>
+  <a href="https://github.com/abdullahikhwan777/EG-Visualizer/forks"><img src="https://img.shields.io/github/forks/abdullahikhwan777/EG-Visualizer?style=for-the-badge&amp;label=Trace%20forks&amp;logo=github&amp;logoColor=c5b4e7&amp;labelColor=111b15&amp;color=322d40" alt="Forks of the Trace repository"></a>
 </p>
+
+<h4 align="center">~/toolkit &nbsp;·&nbsp; languages &amp; tools</h4>
 
 <p align="center">
   <img src="./assets/badges/c.svg" height="30" alt="C">
