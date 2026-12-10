@@ -2,7 +2,7 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/terminal-type-v8-mobile.gif"><img src="./assets/terminal-type-v8.gif" width="100%" alt="hero — terminal session"></picture>
 <picture><source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg"><img src="./assets/whoami.svg" width="100%" alt="whoami — terminal session" loading="lazy"></picture>
 <picture><source media="(max-width: 600px)" srcset="./assets/education-mobile.svg"><img src="./assets/education.svg" width="100%" alt="education — terminal session" loading="lazy"></picture>
-<a href="https://www.codekootu.codes/members"><picture><source media="(max-width: 600px)" srcset="./assets/code-kootu-mobile.svg"><img src="./assets/code-kootu.svg" width="100%" alt="code-kootu — terminal session" loading="lazy"></picture></a>
+<a href="https://www.codekootu.codes/members"><picture><source media="(max-width: 600px)" srcset="./assets/code-kootu-v9-mobile.gif"><img src="./assets/code-kootu-v9.gif" width="100%" alt="code-kootu — terminal session" loading="lazy"></picture></a>
 <a href="https://tracevisualizer.pages.dev/"><picture><source media="(max-width: 600px)" srcset="./assets/trace-mobile.svg"><img src="./assets/trace.svg" width="100%" alt="trace — terminal session" loading="lazy"></picture></a>
 <picture><source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg"><img src="./assets/stack.svg" width="100%" alt="stack — terminal session" loading="lazy"></picture>
 <picture><source media="(max-width: 600px)" srcset="./assets/signal-mobile.svg"><img src="./assets/signal.svg" width="100%" alt="signal — terminal session" loading="lazy"></picture>
