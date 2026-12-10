@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="30" viewBox="0 0 116 30" role="img" aria-label="JavaScript">
+  <title>JavaScript</title>
+  <rect x=".5" y=".5" width="115" height="29" rx="2" fill="#111b15" stroke="#2c4334"/>
+  <g transform="translate(8 5.7) scale(.9)" color="#8aef9f"><rect x="1" y="1" width="18" height="18" rx="1.4" fill="currentColor"/><text x="17.5" y="15.3" text-anchor="end" font-family="Arial,sans-serif" font-size="10.6" font-weight="bold" fill="#111a15">JS</text></g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing=".6">
+    <text x="31" y="19.5" fill="#e0efe5">JAVASCRIPT</text>
+    
+  </g>
+</svg>

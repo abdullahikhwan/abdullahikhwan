@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="30" viewBox="0 0 86 30" role="img" aria-label="Python">
+  <title>Python</title>
+  <rect x=".5" y=".5" width="85" height="29" rx="2" fill="#111b15" stroke="#2c4334"/>
+  <g transform="translate(8 5.7) scale(.9)" color="#8aef9f"><path d="M5 5q0-4 5.2-4h2q4 0 4 3.5V9q0 2-2.5 2h-6Q5 11 5 14H3q-2.2 0-2.2-3.4v-2Q.8 5 4 5h6.5" fill="currentColor"/><path d="M15 15q0 4-5.2 4h-2q-4 0-4-3.5v-1Q3.8 12 7 12h6.7q3.4 0 3.4-3.1V6h.7Q20 6 20 9.6v2q0 3.4-3.2 3.4H10" fill="currentColor" opacity=".7"/><circle cx="8" cy="3.5" r=".85" fill="#111a15"/><circle cx="12" cy="16.5" r=".85" fill="#111a15"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing=".6">
+    <text x="31" y="19.5" fill="#e0efe5">PYTHON</text>
+    
+  </g>
+</svg>

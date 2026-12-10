@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="30" viewBox="0 0 93 30" role="img" aria-label="YouTube">
+  <title>YouTube</title>
+  <rect x=".5" y=".5" width="92" height="29" rx="2" fill="#14221a" stroke="#2c4334"/>
+  <g transform="translate(8 5.7) scale(.9)" color="#c7adff"><rect x="0" y="3" width="21" height="14" rx="4" fill="currentColor"/><path d="m9 6.8 5.3 3.2-5.3 3.2Z" fill="#111a15"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing=".6">
+    <text x="31" y="19.5" fill="#e0efe5">YOUTUBE</text>
+    
+  </g>
+</svg>
